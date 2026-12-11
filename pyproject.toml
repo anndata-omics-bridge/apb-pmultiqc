@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "apb-pmultiqc"
-version = "0.1.1"
+version = "0.1.2"
 description = "Generate pMultiQC reports from stored APB results through QPX"
 readme = "README.md"
 requires-python = ">=3.13"
@@ -14,9 +14,9 @@ authors = [
     { name = "Witold Wolski", email = "wew@fgcz.ethz.ch" },
 ]
 dependencies = [
-    "apb-export>=0.2.2,<0.3",
+    "apb-export>=0.3.0,<0.4",
     "apb2[duckdb]>=0.1.4,<0.2",
-    "apb-catalog>=0.1.6,<0.2",
+    "apb-catalog>=0.1.7,<0.2",
     "apb-fasta>=0.1.2,<0.2",
     "protein-fasta>=0.3.2,<0.4",
     "prozor>=0.1.2,<0.2",
