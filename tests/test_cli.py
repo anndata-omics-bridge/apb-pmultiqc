@@ -46,7 +46,7 @@ def test_reports_all_formats_and_available_levels(
     if "peptidoform_ion" in levels:
         features = pl.read_parquet(output / "data.qpx/apb.feature.parquet")
         assert features.height == 20
-        assert features.get_column("rt").min() == 600.0
+        assert features.get_column("rt").min() == 10.0, "as DIA-NN reports it, in minutes"
         assert "peptide_intensity_distribution_box" in plots
     if "protein" in levels:
         proteins = pl.read_parquet(output / "data.qpx/apb.pg.parquet")

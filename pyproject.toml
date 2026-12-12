@@ -14,9 +14,9 @@ authors = [
     { name = "Witold Wolski", email = "wew@fgcz.ethz.ch" },
 ]
 dependencies = [
-    "apb-export>=0.3.0,<0.4",
+    "apb-export>=0.4.0,<0.5",
     "apb2[duckdb]>=0.1.4,<0.2",
-    "apb-catalog>=0.1.7,<0.2",
+    "apb-catalog>=0.1.8,<0.2",
     "apb-fasta>=0.1.2,<0.2",
     "protein-fasta>=0.3.2,<0.4",
     "prozor>=0.1.2,<0.2",

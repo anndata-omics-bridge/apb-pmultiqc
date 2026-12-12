@@ -16,7 +16,7 @@ Python 3.13 or later, Git and uv 0.12.17 are required. Use the committed applica
 - Stored APB `.h5ad`, `.h5mu`, `.duckdb` or `.parquet` results, including their APB metadata sidecars
 - Existing precursor quantities, protein quantities, or both; no aggregation or vendor re-parsing
 - Grouping, organism, FASTA, SDRF and retention times optional; supplied sample annotations carried into QPX
-- RT resolved by APB Export through the chromatography catalogue and converted to seconds; unresolved original units fail explicitly
+- RT resolved by APB Export through the chromatography catalogue and written as the tool reports it, without unit conversion
 - New output directory required, outside a directory input; existing outputs never overwritten
 
 The output contains `data.qpx/` (Parquet tables and exporter provenance), `multiqc_report.html`, `multiqc_data/`, `execution.log` and `run.json`. The run record contains state, input, timestamps, installed versions and Git revisions, the exact command and failure details. The HTML report is self-contained; keep the other files for reproducibility and diagnostics.
